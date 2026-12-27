@@ -4,11 +4,21 @@ Convert a trusted local OpenUSD assembly to static, individually addressable mes
 
 **Built by Mauricio Longo with AI assistance by Tony.**
 
-Copyright 2026 Mauricio Longo. [Apache License 2.0](LICENSE.txt) · [Credits](NOTICE). Software provided as is. Dependencies and input assets keep their own terms.
+Copyright 2026 Mauricio Longo. [Apache License 2.0 for the software](LICENSE.txt) · [Credits](NOTICE). Software provided as is. Dependencies and input assets keep their own terms.
+
+## Transfer · three OpenUSD assets, one pick-and-place
+
+[![A robot reaches for a red can, grips it and sets it down on the blue station](examples/transfer/preview.jpg)](examples/transfer/)
+
+**[Five-shot edit](https://raw.githubusercontent.com/greisson-com/rigid-usd-bridge/main/examples/transfer/transfer.mp4)** · **[Continuous wide shot](https://raw.githubusercontent.com/greisson-com/rigid-usd-bridge/main/examples/transfer/transfer-wide.mp4)** · [Try the conversion and see the credits](examples/transfer/)
+
+Two 10-second views of the same motion. The bridge converted the meshes and recorded the joint frames. Separate animation and rendering code supplied the movement, camera work, lighting and finishes.
+
+Featuring the **Standard Bots Core** arm, **Robotiq 2F-140** gripper and **NVIDIA** beverage can, adapted from [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) assets.
 
 ## Try it without a model
 
-Extract the ZIP into a fresh directory. No installation into an engine checkout is needed. The converter uses `pxr` and NumPy. Tested on Windows with the Python environment bundled with Blender 5.3.0 (OpenUSD 26.8). Blender hosts Python; no `bpy` import or Blender scene conversion is involved. The optional adapter requires a separate [Ashen Core 0.1.0rc6](https://github.com/nkieswetter/ashen-engine/releases/tag/v0.1.0rc6) environment. No binaries or dependencies are bundled.
+Extract the ZIP into a fresh directory. No installation into an engine checkout is needed. The converter uses `pxr` and NumPy. Tested on Windows with the Python environment bundled with Blender 5.3.0 (OpenUSD 26.8). Blender hosts Python; no `bpy` import or Blender scene conversion is involved. The optional adapter requires a separate [Ashen Core 0.1.0rc6](https://github.com/nkieswetter/ashen-engine/releases/tag/v0.1.0rc6) environment. No executables or dependencies are bundled.
 
 Open PowerShell in the extracted directory containing the scripts. Set `$blender` to your trusted Blender executable. This check builds a synthetic hinged panel in a temporary folder, converts it and checks units, hierarchy, joint frames, indexed UVs, face materials, purpose filtering and overwrite refusal. It does not need Ashen, a GPU render or any downloads.
 

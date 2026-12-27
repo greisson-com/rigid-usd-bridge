@@ -1,9 +1,15 @@
 Rigid USD Bridge 0.1.0-preview.1
 Copyright 2026 Mauricio Longo
 Built by Mauricio Longo with AI assistance by Tony.
-Licensed under the Apache License, Version 2.0. See LICENSE.txt.
+Software licensed under the Apache License, Version 2.0. See LICENSE.txt.
 
 An independent project. The optional adapter targets Ashen Core 0.1.0rc6,
 part of Ashen Engine by Nick. No endorsement or affiliation is implied.
-No engine code, third-party packages, models, or artwork are included.
-The license applies to this distribution, not to assets converted with it.
+No engine code, dependency packages or source models are included.
+
+The software license does not cover the example films, preview or input
+assets. Transfer features adapted models by Standard Bots (Core), Robotiq
+(2F-140) and NVIDIA (food_beverage_can_n01, including label artwork).
+These source assets are licensed under CC BY 4.0, without warranty:
+https://creativecommons.org/licenses/by/4.0/
+See examples/transfer/README.md for source links, modifications and credits.
