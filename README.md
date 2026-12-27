@@ -2,7 +2,9 @@
 
 Convert a trusted local OpenUSD assembly to static, individually addressable mesh parts. Read the result with NumPy, or place it in an Ashen Core scene. The exported asset is data; opening it does not require OpenUSD or a simulation runtime. This is an independent developer preview, not an official Ashen release or a general USD importer.
 
-**Project direction:** Mauricio Longo · AI-assisted implementation and documentation. Copyright 2026 Mauricio Longo. [Apache License 2.0](LICENSE.txt) · [Credits](NOTICE). Software provided as is. Dependencies and input assets keep their own terms.
+**Built by Mauricio Longo with AI assistance by Tony.**
+
+Copyright 2026 Mauricio Longo. [Apache License 2.0](LICENSE.txt) · [Credits](NOTICE). Software provided as is. Dependencies and input assets keep their own terms.
 
 ## Try it without a model
 

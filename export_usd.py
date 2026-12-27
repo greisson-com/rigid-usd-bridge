@@ -1,4 +1,5 @@
-# Rigid USD Bridge | Project direction: Mauricio Longo | AI-assisted implementation
+# Rigid USD Bridge
+# Built by Mauricio Longo with AI assistance by Tony.
 # SPDX-FileCopyrightText: 2026 Mauricio Longo
 # SPDX-License-Identifier: Apache-2.0
 
